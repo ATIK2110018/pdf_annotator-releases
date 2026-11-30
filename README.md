@@ -21,8 +21,8 @@ Choose either the standard installer or the standalone portable executable from 
 
 | Package | Best For | Download |
 | :--- | :--- | :--- |
-| **Windows Installer (NSIS)** | Standard installation with Start Menu & Desktop shortcuts | [Download `PDF.Annotator-1.0.0-setup.exe`](https://github.com/ATIK2110018/pdf_annotator-releases/releases/latest/download/PDF.Annotator-1.0.0-setup.exe) |
-| **Portable Executable** | Run directly without installing (USB / quick use) | [Download `PDF.Annotator-1.0.0-portable.exe`](https://github.com/ATIK2110018/pdf_annotator-releases/releases/latest/download/PDF.Annotator-1.0.0-portable.exe) |
+| **Windows Installer (NSIS)** | Standard installation with Start Menu & Desktop shortcuts | [Download `PDF.Annotator-1.0.1-setup.exe`](https://github.com/ATIK2110018/pdf_annotator-releases/releases/latest/download/PDF.Annotator-1.0.1-setup.exe) |
+| **Portable Executable** | Run directly without installing (USB / quick use) | [Download `PDF.Annotator-1.0.1-portable.exe`](https://github.com/ATIK2110018/pdf_annotator-releases/releases/latest/download/PDF.Annotator-1.0.1-portable.exe) |
 
 > **Windows SmartScreen Note:** Because this release is not yet code-signed with a paid certificate, Windows Defender SmartScreen may display *"Windows protected your PC"* on first launch. Click **More info** → **Run anyway** to open the app.
 
