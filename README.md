@@ -19,7 +19,7 @@
 
 Download the installer from the **[Latest Release](https://github.com/ATIK2110018/pdf_annotator-releases/releases/latest)**:
 
-- **[Download `PDF.Annotator-1.0.1-setup.exe`](https://github.com/ATIK2110018/pdf_annotator-releases/releases/latest/download/PDF.Annotator-1.0.1-setup.exe)** — Windows 10/11 (64-bit) Installer
+- **[Download `PDF.Annotator-1.0.2-setup.exe`](https://github.com/ATIK2110018/pdf_annotator-releases/releases/latest/download/PDF.Annotator-1.0.2-setup.exe)** — Windows 10/11 (64-bit) Installer
 
 > **Windows SmartScreen Note:** Because this release is not yet code-signed with a paid certificate, Windows Defender SmartScreen may display *"Windows protected your PC"* on first launch. Click **More info** → **Run anyway** to open the app.
 
