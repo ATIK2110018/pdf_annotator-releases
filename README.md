@@ -27,16 +27,18 @@ Download the installer from the **[Latest Release](https://github.com/ATIK211001
 
 ## Features
 
-- **Distraction-Free Workspace:** Compact top bar, unified left rail for navigation and tools, slim vertical style controls on the right, and a one-click **Read / Focus Mode**.
-- **PDF & Slide Support:** Open standard `.pdf` documents as well as presentation slides (`.pptx`, `.ppt`, `.odp` — automatically converted to PDF locally using Microsoft PowerPoint or LibreOffice).
+- **Distraction-Free Workspace:** Compact top bar with inline multi-file tabs, unified left rail for navigation and tools, slim vertical style controls on the right, and a one-click **Read / Focus Mode**.
+- **OneNote-Style Blank Notebooks:** Create blank notebooks anytime in **Blank**, **Ruled / Lined**, **Grid / Graph**, or **Dotted** paper styles, write freely, and save as standard `.pdf` files.
+- **Insert Pages Inside Any PDF:** Click **`+ Page`** (or **`▾`** to pick a paper style) to insert a blank, ruled, grid, or dotted page directly below the current page in any open PDF without displacing existing annotations.
+- **PDF & Slide Support:** Open standard `.pdf` documents and presentation slides (`.pptx`, `.ppt`, `.odp` — converted locally via Microsoft PowerPoint or LibreOffice). Registered with Windows **Open With** and **Default Apps**.
 - **Rich Annotation Tools:**
   - Text **Highlight**, **Underline**, and **Strikethrough**
   - **Sticky Notes**, **Add Text**, and **Text Callouts**
   - **Freehand Pen** and **Freehand Highlighter**
   - **Rectangle**, **Arrow**, and **Eraser**
 - **Vertical Style Controls:** Quick color presets, custom color picker, shape fill toggle, and smooth vertical sliders for **Opacity**, **Stroke Width**, and **Font Size**.
-- **Navigation & Review:** Page thumbnails, document bookmarks/outline, full-text search, page rotation, continuous/single/two-page view modes, and a dedicated **Comments & Review** panel with status tracking and replies.
-- **True Vector Export:** Save annotations directly back into standard `.pdf` files with full undo/redo support.
+- **Navigation & Review:** Page thumbnails, document bookmarks/outline, full-text search, page rotation, continuous/single/two-page view modes, page-anchored zoom, and a **Comments & Review** panel with status tracking and replies.
+- **True Vector Export:** Save annotations and inserted pages directly back into standard `.pdf` files with full undo/redo support.
 - **Light & Dark Mode:** Switch seamlessly between light and dark themes.
 
 ---
@@ -45,7 +47,8 @@ Download the installer from the **[Latest Release](https://github.com/ATIK211001
 
 | Shortcut | Action |
 | :--- | :--- |
-| `Ctrl+O` | Open PDF or Slide file |
+| `Ctrl+O` / `Ctrl+T` | Open PDF or Slide file in a new tab |
+| `Ctrl+Tab` / `Ctrl+W` | Switch tabs / Close current tab |
 | `Ctrl+S` / `Ctrl+Shift+S` | Save / Save As PDF |
 | `Ctrl+P` | Print document |
 | `Ctrl+Z` / `Ctrl+Y` | Undo / Redo |
